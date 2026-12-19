@@ -38,7 +38,7 @@ https://github.com/user-attachments/assets/4e0a2d8b-f6b3-493f-9c19-7b9858a735cb
 
 | 1. Venture brief | 2. Live agent activity |
 | :---: | :---: |
-| ![Venture brief form](assets/screenshot-brief.jpg) | ![Live agent activity](assets/screenshot-live-activity.jpg) |
+| ![Venture brief form](assets/screenshot-brief.jpg) | ![Live agent activity](assets/screenshot-live-activity-v2.jpg) |
 | Enter the idea, buyer, sector, features and unit economics. Leave unknown numbers blank. | Watch the five agents work in real time, with a full tool log. |
 
 | 3. Decision and scorecard | 4. Follow-up questions |
