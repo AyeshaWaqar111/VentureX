@@ -160,8 +160,8 @@ Each full assessment takes roughly two minutes and uses about 30-35K tokens.
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/<your-username>/ventureX.git
-cd ventureX
+git clone https://github.com/AyeshaWaqar111/ventureX.git
+cd VentureX
 python -m pip install -r requirements.txt
 ```
 
@@ -257,8 +257,8 @@ New to the code? Follow one assessment: `brief_page()` in `app.py` → `Workspac
 
 ##  Author
 
-**Your Name** · [GitHub](https://github.com/<your-username>) · [LinkedIn](https://linkedin.com/in/<your-profile>)
+**Ayesha Waqar** · [GitHub](https://github.com/AyeshaWaqar111) 
 
 ##  License
 
-Add a license of your choice (for example MIT) in a `LICENSE` file.
+This project is licensed under the MIT License.
