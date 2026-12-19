@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.venv/
+.venturex/
+__pycache__/
+*.pyc

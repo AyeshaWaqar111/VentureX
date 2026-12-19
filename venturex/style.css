@@ -1,0 +1,926 @@
+/* Colors shared by the dashboard and form controls. */
+:root {
+    --ink: #191c3d;
+    --muted: #6c728d;
+    --line: #e8e8f2;
+    --accent: #6e53e7;
+    --mist: #f5f3ff;
+    --paper: #fff;
+}
+
+.stApp {
+    background: #fafafe;
+    color: var(--ink);
+}
+
+[data-testid=stHeader] {
+    background: transparent;
+    height: 2.6rem;
+}
+
+[data-testid=stToolbar] {
+    top: 3px;
+}
+
+[data-testid=stMainBlockContainer] {
+    max-width: 1510px;
+    padding: 1.6rem clamp(18px,2.5vw,44px) 4rem;
+}
+
+/* Sidebar navigation and saved assessments. */
+[data-testid=stSidebar] {
+    border-right: 1px solid var(--line);
+    background: #f7f7fc;
+}
+
+@media(min-width:900px) {
+    [data-testid=stSidebar][aria-expanded=true] {
+        min-width: 235px!important;
+        width: clamp(235px,18vw,280px)!important;
+        max-width: 290px!important;
+    }
+}
+
+[data-testid=stSidebarHeader] {
+    height: 1.45rem!important;
+    padding: .5rem 1rem;
+}
+
+[data-testid=stSidebarUserContent] {
+    padding: 0 5px 1.4rem;
+}
+
+[data-testid=stSidebarUserContent] [data-testid=stVerticalBlock] {
+    gap: .36rem;
+}
+
+[data-testid=stSidebar] [data-testid=stCaptionContainer] {
+    padding: .95rem .55rem .2rem;
+    letter-spacing: .085em;
+    font-size: .69rem;
+    color: #8287a0;
+    font-weight: 650;
+}
+
+[data-testid=stSidebar] .stButton button {
+    justify-content: flex-start;
+    min-height: 40px;
+    font-size: .9rem;
+}
+
+[data-testid=stSidebar] .stButton button p {
+    font-size: .86rem;
+    text-align: left;
+    white-space: nowrap;
+    max-width: 163px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+[data-testid=stSidebar] .stButton button[kind=secondary] {
+    background: transparent;
+    color: #565b78;
+    border-color: transparent;
+}
+
+[data-testid=stSidebar] .stButton button[kind=secondary]:hover,
+[data-testid=stSidebar] .st-key-selected button[kind=secondary] {
+    color: #6242df;
+    background: #ece8ff;
+}
+
+[data-testid=stSidebar] .stButton button[kind=primary] {
+    justify-content: center;
+    min-height: 44px;
+    margin: 12px 0 4px;
+}
+
+[data-testid=stSidebar] [data-testid=stExpander] {
+    margin-top: 18px;
+    background: #fff;
+}
+
+button[kind],a[data-testid=stBaseLinkButton-secondary] {
+    border-radius: 10px!important;
+    font-weight: 550;
+    min-height: 2.5rem;
+}
+
+button[kind=primary],button[kind=primaryFormSubmit] {
+    background: linear-gradient(105deg,#7456f1,#6046d8);
+    border-color: #6d50e8;
+    box-shadow: 0 5px 14px #7051dc23;
+    color: white;
+}
+
+button[kind=primary]:hover,button[kind=primaryFormSubmit]:hover {
+    background: #573acc;
+    color: white;
+}
+
+/* Page headings, forms, input fields and metrics. */
+h1,h2,h3,h4 {
+    color: var(--ink);
+    letter-spacing: -.03em;
+}
+
+h3 {
+    font-size: 1.12rem!important;
+    padding: .2rem 0!important;
+}
+
+hr {
+    border-color: var(--line);
+    margin: .45rem 0;
+}
+
+[data-testid=stForm],[data-testid=stExpander],[data-testid=stVerticalBlockBorderWrapper] {
+    border-color: var(--line);
+}
+
+[data-testid=stForm],[data-testid=stExpander] {
+    background: var(--paper);
+    border-radius: 15px;
+    box-shadow: 0 3px 13px #27285f04;
+}
+
+[data-testid=stForm] {
+    padding: clamp(18px,1.9vw,30px);
+    border: 1px solid #e4e3ef;
+}
+
+[data-testid=stForm] [data-testid=stVerticalBlock] {
+    gap: .85rem;
+}
+
+[data-testid=stWidgetLabel] p {
+    font-size: .85rem;
+    font-weight: 540;
+    color: #343955;
+}
+
+[data-baseweb=input],[data-baseweb=textarea],[data-baseweb=select]>div {
+    background: #fbfbff;
+    border: 1px solid #dfdfec;
+    border-radius: 9px;
+}
+
+[data-baseweb=input]:focus-within,[data-baseweb=textarea]:focus-within,[data-baseweb=select]>div:focus-within {
+    border-color: #7961ee;
+    box-shadow: 0 0 0 3px #7961ee10;
+}
+
+input,textarea,[data-baseweb=select] * {
+    font-size: .92rem!important;
+}
+
+[data-testid=stNumberInput] button {
+    background: transparent;
+}
+
+[data-testid=stCaptionContainer] {
+    color: var(--muted);
+}
+
+[data-testid=stMetric] {
+    background: white;
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+[data-testid=stMetricValue] {
+    font-size: clamp(1.18rem,1.7vw,1.7rem);
+    font-weight: 660;
+    letter-spacing: -.04em;
+    color: #42328c;
+}
+
+[data-testid=stMetricLabel] p {
+    font-size: .78rem;
+    color: var(--muted);
+}
+
+[data-testid=stExpander] details>summary {
+    font-weight: 600;
+    padding: .8rem 1rem;
+}
+
+[data-testid=stExpander] details>summary p {
+    font-size: .94rem;
+    font-weight: 600;
+}
+
+/* Reusable layout, icons and labels from ui.py. */
+.vx,.vx * {
+    box-sizing: border-box;
+}
+
+.vx {
+    color: var(--ink);
+    font-size: .89rem;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.vx b,.vx strong {
+    font-weight: 640;
+}
+
+.vx small,.vx .sub {
+    display: block;
+    color: var(--muted);
+    font-size: .77rem;
+    line-height: 1.45;
+}
+
+.vx .overline,.overline {
+    color: #797f9c;
+    font-size: .66rem;
+    line-height: 1.6;
+    font-weight: 700;
+    letter-spacing: .105em;
+    text-transform: uppercase;
+}
+
+.vx .row,.vx.row {
+    display: flex;
+    gap: 11px;
+    align-items: center;
+}
+
+.vx .between,.vx.between {
+    justify-content: space-between;
+}
+
+.vx .grow {
+    flex: 1;
+    min-width: 0;
+}
+
+.vx .glyph {
+    display: inline-block;
+    vertical-align: middle;
+    flex: none;
+    background: currentColor;
+}
+
+.vx .tile {
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: var(--wash,#eeeaff);
+    color: var(--tone,#7355ef);
+    width: 34px;
+    height: 34px;
+    flex: none;
+}
+
+.vx .brand {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg,#967aff,#5736d3);
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 13px #6546d42b;
+}
+
+.wordmark {
+    padding: 0 6px 12px;
+}
+
+.wordmark b {
+    font-size: 1.11rem;
+    letter-spacing: -.035em;
+}
+
+.vx .dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #19b282;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.vx .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 9px;
+    border-radius: 30px;
+    font-size: .7rem;
+    line-height: 1.4;
+    color: #6252b2;
+    background: #f0edff;
+    font-weight: 550;
+    white-space: nowrap;
+}
+
+.vx .good {
+    color: #007a5f;
+    background: #e6f8f2;
+}
+
+.vx .warn {
+    color: #9f5421;
+    background: #fff0df;
+}
+
+.mast {
+    padding: 0 0 13px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 3px;
+}
+
+.mast h1 {
+    margin: 0!important;
+    font-size: clamp(1.42rem,2vw,2rem);
+    font-weight: 680;
+    line-height: 1.2;
+    padding: .25rem 0 0;
+    letter-spacing: -.045em;
+}
+
+.mast .sub {
+    margin-top: 6px;
+}
+
+.vx .panel,.vx.panel {
+    background: white;
+    padding: 19px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 4px 18px #28225705;
+}
+
+.vx .panel+.panel {
+    margin-top: 14px;
+}
+
+.vx .panel-title {
+    font-size: .97rem;
+    letter-spacing: -.018em;
+    font-weight: 660;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vx .panel-title .glyph {
+    color: var(--accent);
+}
+
+/* Feasibility ring, progress bars and status colors for the five agents. */
+.vx .pulse-title {
+    font-size: 1.1rem;
+    font-weight: 660;
+    margin: 4px 0 13px;
+    letter-spacing: -.025em;
+}
+
+.vx .ring {
+    width: 86px;
+    height: 86px;
+    flex: none;
+    border-radius: 50%;
+    background: conic-gradient(#7656ef var(--angle),#efedf6 0);
+    padding: 7px;
+}
+
+.vx .ring>div {
+    background: white;
+    height: 100%;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.vx .ring b {
+    font-size: 1.28rem;
+    line-height: 1.15;
+    letter-spacing: -.025em;
+}
+
+.vx .ring small {
+    font-size: .66rem;
+    margin-top: 3px;
+}
+
+.vx .agent {
+    margin-top: 13px;
+    gap: 10px;
+}
+
+.vx .agent b {
+    display: block;
+    font-size: .82rem;
+}
+
+.vx .agent small {
+    font-size: .73rem;
+}
+
+.vx .agent.running small {
+    color: var(--tone);
+    font-weight: 600;
+}
+
+.vx .agent.incomplete small,.vx .agent.blocked small {
+    color: #b45828;
+}
+
+.vx .segments {
+    display: flex;
+    gap: 4px;
+    margin-top: 19px;
+}
+
+.vx .segments i,.vx .meter {
+    height: 4px;
+    border-radius: 8px;
+    flex: 1;
+    background: #eeeef6;
+}
+
+.vx .meter {
+    margin-top: 5px;
+}
+
+.vx .meter i {
+    display: block;
+    background: var(--tone);
+    height: 100%;
+    border-radius: 8px;
+}
+
+.vx .dimension {
+    margin-top: 12px;
+    font-size: .76rem;
+}
+
+.vx .signal {
+    background: #f8f8fd;
+    padding: 11px;
+    border-radius: 10px;
+    font-size: .79rem;
+    margin-top: 11px;
+    line-height: 1.5;
+}
+
+.vx .signal strong {
+    display: block;
+    font-size: .72rem;
+    color: #654dc4;
+    margin-bottom: 2px;
+}
+
+.vx .foot {
+    padding: 15px 3px;
+    display: flex;
+    gap: 6px;
+    align-items: flex-start;
+    font-size: .74rem;
+    color: var(--muted);
+}
+
+.vx .foot .glyph {
+    color: var(--accent);
+    margin-top: 2px;
+}
+
+/* Analyst banner, numbered form steps and live progress feed. */
+.analyst {
+    padding: 0 2px 1px;
+}
+
+.analyst .brand {
+    width: 36px;
+    height: 36px;
+}
+
+.vx .step {
+    font-size: .74rem;
+    color: #7961dd;
+    border-radius: 8px;
+    background: #f2eeff;
+    padding: 5px 8px;
+    font-weight: 600;
+}
+
+.vx .step-title {
+    font-size: 1.08rem;
+    letter-spacing: -.02em;
+}
+
+.vx .lead {
+    font-size: .88rem;
+    color: #5b607e;
+    line-height: 1.6;
+    margin-top: 5px;
+}
+
+.vx .stream-head {
+    font-size: 1.02rem;
+    font-weight: 620;
+    color: #5e47c7;
+}
+
+.vx .trace {
+    position: relative;
+    border-left: 1px solid #e6dffb;
+    padding: 0 0 15px 16px;
+    margin-left: 7px;
+}
+
+.vx .trace:last-child {
+    padding-bottom: 0;
+    border: 0;
+}
+
+.vx .trace:before {
+    position: absolute;
+    content: "";
+    height: 8px;
+    width: 8px;
+    border-radius: 50%;
+    background: #b2a3ea;
+    top: 6px;
+    left: -4px;
+}
+
+.vx .trace:last-child:before {
+    background: var(--accent);
+    box-shadow: 0 0 0 4px #eeeaff;
+}
+
+.vx .trace time {
+    font-size: .7rem;
+    color: #8487a3;
+    float: right;
+}
+
+.vx .trace span {
+    font-size: .81rem;
+    color: #606682;
+    display: block;
+}
+
+.vx .stream-body {
+    margin-top: 19px;
+}
+
+.vx .breathe {
+    animation: breathe 1.35s ease-in-out infinite;
+}
+
+.vx .thinking {
+    background: linear-gradient(110deg,#5c43c7 20%,#ac99fe 45%,#5c43c7 65%);
+    background-size: 230% auto;
+    background-clip: text;
+    color: transparent;
+    animation: shine 2.5s linear infinite;
+}
+
+/* Motion effects and the transition into a finished report. */
+@keyframes shine {
+    to {
+        background-position: -230% center;
+    }
+}
+
+@keyframes breathe {
+    50% {
+        opacity: .35;
+        transform: scale(.84);
+    }
+}
+
+@media (prefers-reduced-motion:no-preference) {
+    .st-key-assessment_report {
+        animation: report-in .24s ease-out;
+    }
+    @keyframes report-in {
+        from {
+            opacity: 0;
+            transform: translateY(5px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .vx * {
+        animation: none!important;
+    }
+}
+
+/* Scrollable activity log. */
+.feed {
+    max-height: 375px;
+    overflow: auto;
+}
+
+.feedrow {
+    display: grid;
+    grid-template-columns: 4.5em 6em 1fr;
+    gap: 8px;
+    font-size: .8rem;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    overflow-wrap: anywhere;
+}
+
+.feedrow b {
+    color: #6550ca;
+}
+
+.feedrow time {
+    color: #797f9c;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Decision summary, evidence links and statistics. */
+.vx .decision {
+    background: linear-gradient(115deg,#342778,#5841bf);
+    color: white;
+    padding: 23px;
+    border-radius: 16px;
+}
+
+.vx .decision .overline,.vx .decision .sub {
+    color: #d6d0ff;
+}
+
+.vx .decision h2 {
+    color: white;
+    font-size: 1.45rem;
+    margin: 5px 0 10px;
+    padding: 0;
+}
+
+.vx .decision p {
+    font-size: .92rem;
+    line-height: 1.65;
+    margin: 0;
+    color: #f7f5ff;
+}
+
+.vx.grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 12px;
+}
+
+.vx.grid .panel {
+    margin: 0;
+}
+
+.vx .entry {
+    margin: 0 0 13px;
+    white-space: pre-line;
+}
+
+.vx .entry:last-child {
+    margin: 0;
+}
+
+.vx .field {
+    display: block;
+    font-size: .74rem;
+    font-weight: 650;
+    color: #6651c7;
+    margin-bottom: 4px;
+}
+
+.vx .quote {
+    border-left: 3px solid #d7ceff;
+    padding: 4px 12px;
+    color: #626886;
+    font-size: .82rem;
+    margin: 10px 0;
+}
+
+.vx a {
+    color: #5e43cd;
+    text-decoration: none;
+    font-size: .79rem;
+    font-weight: 580;
+}
+
+.vx a:hover {
+    text-decoration: underline;
+}
+
+.vx .line {
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+    margin-top: 12px;
+}
+
+.vx .stat {
+    display: block;
+    font-size: 1.13rem;
+    letter-spacing: -.035em;
+    margin-top: 3px;
+    font-weight: 660;
+}
+
+.vx .statgrid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 10px;
+}
+
+.vx .statgrid>div {
+    background: #f7f6fc;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.vx .number {
+    font-size: .76rem;
+    font-weight: 650;
+    padding: 6px 9px;
+    color: #6547d1;
+    background: var(--mist);
+    border-radius: 9px;
+    align-self: flex-start;
+}
+
+.vx .checklist>.row+.row {
+    margin-top: 12px;
+}
+
+.vx .case+.case {
+    padding-top: 15px;
+    border-top: 1px solid var(--line);
+    margin-top: 15px;
+}
+
+/* Keep the monitor visible on wide screens and stack the panels on smaller ones. */
+@media(min-width:1050px) {
+    [data-testid=stColumn]:has(.st-key-monitor) {
+        position: sticky;
+        top: 2.8rem;
+        align-self: flex-start;
+        max-height: calc(100vh - 3.2rem);
+        overflow-y: auto;
+        scrollbar-width: thin;
+    }
+}
+
+@media(max-width:1050px) {
+    [data-testid=stHorizontalBlock]:has(> [data-testid=stColumn] .st-key-monitor) {
+        flex-wrap: wrap;
+    }
+    [data-testid=stHorizontalBlock]:has(> [data-testid=stColumn] .st-key-monitor)>[data-testid=stColumn] {
+        min-width: 100%;
+        width: 100%;
+        flex: 1 1 100%;
+    }
+    .vx.monitor {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+    .vx.monitor .panel {
+        margin: 0;
+    }
+}
+
+@media(max-width:640px) {
+    [data-testid=stMainBlockContainer] {
+        padding: 3.3rem 1rem 2rem;
+    }
+    .vx.monitor,.vx.grid {
+        display: block;
+    }
+    .vx.grid .panel+.panel {
+        margin-top: 10px;
+    }
+    .vx .pill {
+        white-space: normal;
+    }
+    .mast>.pill {
+        display: none;
+    }
+    .vx .panel,.vx.panel {
+        padding: 15px;
+    }
+    .feedrow {
+        grid-template-columns: 1fr 2fr;
+    }
+    .feedrow span {
+        grid-column: 1/-1;
+    }
+}
+
+/* Streamlit sidebar spacing and header controls. */
+[data-testid=stSidebarContent] {
+    padding: 0 4px;
+}
+
+[data-testid=stSidebar] [data-testid=stButton] button {
+    justify-content: flex-start;
+}
+
+[data-testid=stSidebar] [data-testid=stButton] button[kind=primary] {
+    justify-content: center;
+}
+
+[data-testid=stSidebar] [data-testid=stButton] button p {
+    margin: 0;
+}
+
+[data-testid=stSidebar] .wordmark {
+    padding-left: 9px;
+}
+
+[data-testid=stSidebar] .wordmark small {
+    white-space: nowrap;
+    font-size: .73rem;
+}
+
+[data-testid=stAppDeployButton] {
+    display: none;
+}
+
+[data-testid=stHeader] {
+    pointer-events: none;
+}
+
+[data-testid=stHeader] button {
+    pointer-events: auto;
+}
+
+.vx .decision h2 {
+    margin: .3rem 0 .6rem;
+}
+
+.vx .statgrid,.vx.statgrid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 10px;
+}
+
+.vx.statgrid>div {
+    background: #f7f6fc;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+@media(max-width:540px) {
+    .vx.statgrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Group related findings under one heading. */
+.vx .point-list {
+    margin: 1.05rem 0;
+    line-height: 1.56;
+}
+
+.vx .point-list:first-child {
+    margin-top: 0;
+}
+
+.vx .point-list:last-child {
+    margin-bottom: 0;
+}
+
+.vx .point-list .field {
+    font-size: .88rem;
+    margin-bottom: .45rem;
+}
+
+.vx .point-list ul {
+    padding: 0 0 0 1.2rem;
+    margin: 0;
+}
+
+.vx .point-list li {
+    font-size: .89rem;
+    padding-left: .22rem;
+    margin: .44rem 0;
+    line-height: 1.55;
+}
+
+.vx .point-list li::marker {
+    color: #7961dd;
+}
+
+.vx .point-list a {
+    font-size: .85rem;
+}
+
+.vx .point-list+.point-list {
+    border-top: 1px solid var(--line);
+    padding-top: 1rem;
+}
