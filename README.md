@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 VentureX
+#  VentureX
 
 **AI-powered feasibility research for early-stage B2B software ideas in Lahore, Pakistan**
 
@@ -16,7 +16,7 @@ Five specialist AI agents research your idea, check the market, compare it with 
 
 ---
 
-## 🎬 Demo video
+##  Demo video
 
 <!--
   TIP: GitHub plays a video inline only when it is uploaded through GitHub itself.
@@ -26,13 +26,15 @@ Five specialist AI agents research your idea, check the market, compare it with 
      and delete the thumbnail link below if you like.
 -->
 
-[![Watch the VentureX demo](assets/screenshot-result.jpg)](assets/demo.mp4)
 
-▶️ *Click the image to watch the ~3 minute walkthrough: filling the brief, live agent activity, the final decision, PDF download and follow-up questions.*
+
+https://github.com/user-attachments/assets/4e0a2d8b-f6b3-493f-9c19-7b9858a735cb
+
+*Click the image to watch the ~3 minute walkthrough: filling the brief, live agent activity, the final decision, PDF download and follow-up questions.*
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 | 1. Venture brief | 2. Live agent activity |
 | :---: | :---: |
@@ -44,7 +46,7 @@ Five specialist AI agents research your idea, check the market, compare it with 
 | ![Feasibility decision](assets/screenshot-result.jpg) | ![Follow-up chat](assets/screenshot-followup.jpg) |
 | Feasibility score, risk level, cited sources and a downloadable PDF. | Ask questions about the saved report, e.g. *"What should my MVP include?"* |
 
-### 📄 Sample PDF report
+###  Sample PDF report
 
 The app generates a PDF like the one below (example: **DineFlow Lahore**, a restaurant POS idea that scored **70.45 / 100 - Feasible, moderate risk**).
 
@@ -54,7 +56,7 @@ The app generates a PDF like the one below (example: **DineFlow Lahore**, a rest
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Scope check first.** The Idea agent extracts the buyer, product, sector and missing details. Ideas outside early-stage B2B software for Lahore businesses stop here.
 - **Human review step (optional).** Approve or revise the extracted profile before any research starts.
@@ -68,7 +70,7 @@ The app generates a PDF like the one below (example: **DineFlow Lahore**, a rest
 
 ---
 
-## 🧠 How it works
+##  How it works
 
 ```mermaid
 flowchart LR
@@ -104,7 +106,7 @@ Historical outcomes inform the discussion but carry no score weight.
 
 ---
 
-## 🧰 Tech stack
+##  Tech stack
 
 | Area | Tools |
 | --- | --- |
@@ -119,7 +121,7 @@ Historical outcomes inform the discussion but carry no score weight.
 
 ---
 
-## 📊 Evaluation and tracing (LangSmith)
+##  Evaluation and tracing (LangSmith)
 
 VentureX is traced end to end and evaluated against reference cases with an LLM judge.
 
@@ -153,7 +155,7 @@ Each full assessment takes roughly two minutes and uses about 30-35K tokens.
 
 ---
 
-## ⚙️ Getting started
+##  Getting started
 
 ### 1. Clone and install
 
@@ -185,7 +187,7 @@ Then fill in `.env`:
 | `LANGSMITH_API_KEY_FOR_EVAL`, `EVAL_JUDGE_MODEL` | Optional evaluation runs |
 | `VENTUREX_DATA_DIR` | Optional data folder (default `.venturex/`) |
 
-> ⚠️ **Never commit your real `.env` file.** It is already listed in `.gitignore`. Only `.env.example` belongs in the repository.
+>  **Never commit your real `.env` file.** It is already listed in `.gitignore`. Only `.env.example` belongs in the repository.
 
 ### 3. Run
 
@@ -199,7 +201,7 @@ Open the local URL that Streamlit prints. If you use OmniRoute, start it before 
 
 ---
 
-## 🧪 Run the evaluations
+##  Run the evaluations
 
 ```bash
 python evaluate.py --check     # validate the local CSV (no model calls)
@@ -214,7 +216,7 @@ Evaluations are resumable. Re-running continues pending examples under the same 
 
 ---
 
-## 📁 Project structure
+##  Project structure
 
 ```text
 ventureX/
@@ -244,7 +246,7 @@ New to the code? Follow one assessment: `brief_page()` in `app.py` → `Workspac
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 
 - Market evidence is mostly vendor-authored or secondary content. It does not replace real customer interviews.
 - Scores follow project-defined rubric rules, not a guarantee of business success.
@@ -253,10 +255,10 @@ New to the code? Follow one assessment: `brief_page()` in `app.py` → `Workspac
 
 ---
 
-## 👤 Author
+##  Author
 
 **Your Name** · [GitHub](https://github.com/<your-username>) · [LinkedIn](https://linkedin.com/in/<your-profile>)
 
-## 📜 License
+##  License
 
 Add a license of your choice (for example MIT) in a `LICENSE` file.
